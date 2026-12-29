@@ -11,43 +11,41 @@
 <table>
   <tr>
     <td align="center">
-      <img src="https://jsdelivr.net" width="40"/><br>C#
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="40"/><br>C#
     </td>
     <td align="center">
-      <img src="https://jsdelivr.net" width="40"/><br>.NET
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dot-net/dot-net-original.svg" width="40"/><br>.NET
     </td>
     <td align="center">
-      <img src="https://jsdelivr.net" width="40"/><br>SQL Server
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="40"/><br>SQL Server
     </td>
     <td align="center">
-      <img src="https://jsdelivr.net" width="40"/><br>Oracle
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" width="40"/><br>Oracle
     </td>
     <td align="center">
-      <img src="https://jsdelivr.net" width="40"/><br>Python
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40"/><br>Python
     </td>
     <td align="center">
-      <img src="https://jsdelivr.net" width="40"/><br>RabbitMQ
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rabbitmq/rabbitmq-original.svg" width="40"/><br>RabbitMQ
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="https://jsdelivr.net" width="40"/><br>Docker
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="40"/><br>Docker
     </td>
     <td align="center">
-      <img src="https://jsdelivr.net" width="40"/><br>Kubernetes
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" width="40"/><br>Kubernetes
     </td>
     <td align="center">
-      <img src="https://jsdelivr.net" width="40"/><br>Git
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40"/><br>Git
     </td>
     <td align="center">
-      <img src="https://jsdelivr.net" width="40"/><br>HTML
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="40"/><br>HTML
     </td>
     <td align="center">
-      <img src="https://jsdelivr.net" width="40"/><br>CSS
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="40"/><br>CSS
     </td>
-    <td align="center">
-      <!-- Espaço vazio para alinhamento 6x2 -->
-    </td>
+    <td align="center"></td>
   </tr>
 </table>
 
