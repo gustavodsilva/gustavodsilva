@@ -11,10 +11,10 @@
 <table>
   <tr>
     <td align="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="40"/><br>C#
+      <img src="https://jsdelivr.net" width="40"/><br>C#
     </td>
     <td align="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg" width="40"/><br>.NET
+      <img src="https://jsdelivr.net" width="40"/><br>.NET
     </td>
     <td align="center">
       <img src="https://jsdelivr.net" width="40"/><br>SQL Server
@@ -23,7 +23,7 @@
       <img src="https://jsdelivr.net" width="40"/><br>Oracle
     </td>
     <td align="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40"/><br>Python
+      <img src="https://jsdelivr.net" width="40"/><br>Python
     </td>
     <td align="center">
       <img src="https://jsdelivr.net" width="40"/><br>RabbitMQ
@@ -31,19 +31,19 @@
   </tr>
   <tr>
     <td align="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40"/><br>Docker
+      <img src="https://jsdelivr.net" width="40"/><br>Docker
     </td>
     <td align="center">
       <img src="https://jsdelivr.net" width="40"/><br>Kubernetes
     </td>
     <td align="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40"/><br>Git
+      <img src="https://jsdelivr.net" width="40"/><br>Git
     </td>
     <td align="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40"/><br>HTML
+      <img src="https://jsdelivr.net" width="40"/><br>HTML
     </td>
     <td align="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40"/><br>CSS
+      <img src="https://jsdelivr.net" width="40"/><br>CSS
     </td>
     <td align="center">
       <!-- Espaço vazio para alinhamento 6x2 -->
